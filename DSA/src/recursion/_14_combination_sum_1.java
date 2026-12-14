@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
-public class _14_combination_sum {
+public class _14_combination_sum_1 {
     public static void main(String[] args){
         int target = 7;
         List<Integer> list = new ArrayList<>(Arrays.asList(2,3,6,7));
